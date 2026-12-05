@@ -1,4 +1,3 @@
-# ---------- Etapa 1: builder ----------
 FROM node:20-alpine AS builder
 
 WORKDIR /app
@@ -9,7 +8,6 @@ RUN npm ci
 COPY . .
 RUN npm run build
 
-# ---------- Etapa 2: runner ----------
 FROM node:20-alpine AS runner
 
 WORKDIR /app
